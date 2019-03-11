@@ -3,7 +3,7 @@
 [[Images/Tasks.png]]
 
 ## Affichage sur mobile
-[[Images/mobile.jpg]]
+![](Images/mobile.jpg)
 
 # Fonctionnalités
 
