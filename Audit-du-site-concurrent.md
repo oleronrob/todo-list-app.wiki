@@ -3,8 +3,8 @@
 [[Images/Tasks.png]]
 
 ## Affichage sur mobile
-[[Images/mobile.jpg]]
-
+[[Images/mobile.png]]
+![](https://github.com/oleronrob/todo-list-app/wiki/Images/mobile.png)
 # Fonctionnalités
 
 # Performances
