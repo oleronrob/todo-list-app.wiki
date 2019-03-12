@@ -4,6 +4,8 @@
 
 ## Affichage sur mobile
 [[Images/mobile.png]]
+
+[[Images/pub.png]]
 # Fonctionnalités
 
 # Performances
