@@ -2,20 +2,30 @@
 ## Affichage sur PC
 [[Images/Tasks.png]]
 
-[Affiche sur mobile](https://raw.githubusercontent.com/wiki/oleronrob/todo-list-app/Images/mobile.PNG)
 ## Affichage sur mobile
-[[Images/mobile.png]]
+[Affiche sur mobile](https://raw.githubusercontent.com/wiki/oleronrob/todo-list-app/Images/mobile.png
 
+## Affichage avec publicité
+[Affiche sur mobile](https://raw.githubusercontent.com/wiki/oleronrob/todo-list-app/Images/pub.PNG)
 
 # Fonctionnalités
-[[Images/pub.PNG]]
-# Performances
-[test google](https://developers.google.com/speed/pagespeed/insights/?hl=fr&url=http%3A%2F%2Ftodolistme.net%2F)
-[[Images/test01.PNG]]
 
-Pour:
+* Création de todos
+* Création de listes de todos
+* Création de catégories de listes
+* Programmer un todo à demain
+* Programmer un todo à une date future
+* Marquer un todo comme réalisé
+* Effacer un todo
+* Une aide en ligne
+* Trier les todos
+* Imprimer une liste
+* Liens pub pour Facebook et Tweeter
 
-Contre:
+# Test d'audit
+* [Test Google](https://raw.githubusercontent.com/wiki/oleronrob/todo-list-app/Images/testgoogle.png)
+* [Test Dareboost](https://raw.githubusercontent.com/wiki/oleronrob/todo-list-app/Images/test01.PNG)
+* [Rapport Dareboost](https://raw.githubusercontent.com/wiki/oleronrob/todo-list-app/pdf/Dareboost_report.pdf)
 
 # Performance
 
@@ -36,6 +46,8 @@ L'optimisation des images par la minification ou par l'utilisation de sprites cs
 * Le nombre de requêtes HTTP est trop important
 * Les images ne sont pas mises en cache.
 * Le footer n'est pas commun à toutes les pages.
+* Certaines fonctionnalités ne fonctionnent pas (annuler la dernière action, utiliser la synchronisation externe...)
+* Le nombre de requêtes vers des domaines externes est important :[Liste des domaines requêtés](https://raw.githubusercontent.com/wiki/oleronrob/todo-list-app/Images/domaines.PNG)
 
 
 ## Sécurité : 
