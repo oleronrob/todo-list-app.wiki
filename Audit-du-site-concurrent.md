@@ -2,6 +2,7 @@
 ## Affichage sur PC
 [[Images/Tasks.png]]
 
+[Affiche sur mobile](https://raw.githubusercontent.com/wiki/oleronrob/todo-list-app/Images/mobile.PNG)
 ## Affichage sur mobile
 [[Images/mobile.png]]
 
