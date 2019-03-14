@@ -31,6 +31,11 @@ L'optimisation des images par la minification ou par l'utilisation de sprites cs
 * L'image de fond pourrait être supprimée au profit d'une couleur simple (gain de 129 KB).
 * L'utilisation de bibliothèques obsolètes et pas forcément nécessaires est à revoir.
 * Les scripts js de l'application servant au fonctionnement de l'application représentent 1/4 des scripts chargés, le reste concerne la publicité ou des outils stats.
+* Certains éléments ne sont affichés dans tous les navigateurs.
+* Le nombre de requêtes HTTP est trop important
+* Les images ne sont pas mises en cache.
+* Le footer n'est pas commun à toutes les pages.
+
 
 ## Sécurité : 
 
@@ -42,6 +47,22 @@ L'optimisation des images par la minification ou par l'utilisation de sprites cs
 
 * Pas de balise META sur le viewport.
 * Font-size trop petit pour utilisation sur mobile.
+
+## Accessibilité : 
+Les images n'ont pas d'attribut ALT.
+Les formulaires n'ont pas de label.
+Le constrate des couleurs n'est pas suffisant.
+Un ID est utilisé plusieurs fois.
+
+
+# Possibilités d'améliorations : 
+
+* Minifier les images.
+* Utiliser un framework de rendu ou mettre les pages d'information et d'aide en modal afin de ne pas recharger constamment les pages.
+* Passer en HTTPS pour la sécurité.
+* Réaliser un serveur de stockage externe qui fonctionne.
+* Utiliser un fichier CSS adapté(couleur, mobile).
+* Utiliser une police de caractère plus lisible.
 
 
 
