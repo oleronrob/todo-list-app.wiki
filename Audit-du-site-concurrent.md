@@ -3,10 +3,10 @@
 [[Images/Tasks.png]]
 
 ## Affichage sur mobile
-[Affiche sur mobile](https://raw.githubusercontent.com/wiki/oleronrob/todo-list-app/Images/mobile.png
+[Affiche sur mobile](https://raw.githubusercontent.com/wiki/oleronrob/todo-list-app/Images/mobile.png)
 
 ## Affichage avec publicité
-[Affiche sur mobile](https://raw.githubusercontent.com/wiki/oleronrob/todo-list-app/Images/pub.PNG)
+[Affichage pub](https://raw.githubusercontent.com/wiki/oleronrob/todo-list-app/Images/pub.PNG)
 
 # Fonctionnalités
 
