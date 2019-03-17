@@ -34,7 +34,39 @@
 ### View._editItem(id, title)
 ### View._editItemDone(id, title)
 ### View.render(viewCmd, parameter)
-#### showEntries
+#### showEntries()
+#### removeItem()
+#### updateElementCount()
+#### clearCompletedButton
+#### contentBlockVisibility()
+#### toggleAll()
+#### setFilter()
+#### clearNewTodo()
+#### ElementComplete()
+#### editItem()
+#### editItemDone()
+
+### View._itemId(element)
+### View._bindItemEditDone(handler)
+### View._bindItemEditCancel(handler)
+### View.bind(event, handler)
+
+## CONTROLLER
+### Controller.setView(locationHash)
+### Controller.showAll()
+### Controller.showActive()
+### Controller.showCompleted()
+### Controller.addItem(title)
+### Controller.editItem(id)
+### Controller.editItemSave(id,title)
+### Controller.editItemCancel(id)
+### Controller.removeItem(id)
+### Controller.removeCompletedItems()
+### Controller.toggleComplete(id, completed, silent)
+### Controller.toggleAll(completed)
+### Controller._filter(force)
+### Controller._updateFilterState(currentPage)
+
 
 
 
