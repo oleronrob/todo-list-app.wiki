@@ -13,9 +13,17 @@ Local storage is used to save todos in your browser.
 
 ## Prerequisites
 
-node
+node js [Node js Website](https://nodejs.org/en/)
+check node version
+```
+node -v
+```
 
 npm
+check npm version
+```
+npm -v
+```
 
 ## Installation: 
 
@@ -37,7 +45,7 @@ You can open the ```index.html``` file on your browser.
 
 
 ## Usage: 
-:heavy_exclamation_mark:  ** This application use browser storage so avoid clear browser storage. It will remove all todos.
+:heavy_exclamation_mark:  ## This application use browser storage so avoid clear browser storage. It will remove all todos.
 
 ## Contributing: 
 
