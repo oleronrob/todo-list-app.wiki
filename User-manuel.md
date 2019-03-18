@@ -14,13 +14,16 @@ Local storage is used to save todos in your browser.
 ## Prerequisites
 
 node js [Node js Website](https://nodejs.org/en/)
-check node version
+
+check node version:
+
 ```
 node -v
 ```
 
 npm
-check npm version
+
+check npm version:
 ```
 npm -v
 ```
