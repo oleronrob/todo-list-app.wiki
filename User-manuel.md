@@ -1,5 +1,5 @@
 # TODO LIST APPLICATION
-:heavy_exclamation_mark:
+
 # todo-list-app
 Audit a todo application
 
@@ -37,7 +37,7 @@ You can open the ```index.html``` file on your browser.
 
 
 ## Usage: 
-The next section is usage, in which you instruct other people on how to use your project after they’ve installed it. This would also be a good place to include screenshots of your project in action.
+:heavy_exclamation_mark:  ** This application use browser storage so avoid clear browser storage. It will remove all todos.
 
 ## Contributing: 
 
