@@ -17,7 +17,7 @@
 ### store.remove
 ### store.drop
 
-[## Model](https://github.com/oleronrob/todo-list-app/wiki/Model)
+## [Model](https://github.com/oleronrob/todo-list-app/wiki/Model)
 ## TODO MODEL
 ### Model.create
 ### Model.read
