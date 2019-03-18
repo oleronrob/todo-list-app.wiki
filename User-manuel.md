@@ -48,14 +48,14 @@ You can open the ```index.html``` file on your browser.
 
 
 ## Usage: 
-:heavy_exclamation_mark:  ## This application use browser storage so avoid clear browser storage. It will remove all todos.
+:heavy_exclamation_mark:  **This application uses browser storage so avoid clear browser storage. It will remove all todos.**
 
 ## Contributing: 
 
-No Contributors needed. This is just an exercice.
+No Contributors needed. This is just an test.
 
 ## Credits: 
-
+This application is a fork.
 Copyright (c) Addy Osmani, Sindre Sorhus, Pascal Hartig, Stephen Sawchuk.
 
 ## License: 
