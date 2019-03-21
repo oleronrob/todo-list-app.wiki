@@ -1,4 +1,6 @@
+## Dependencies
 
+[[Images/packagejson.PNG]]
 ## Arborescence
 
 [[Images/tree.PNG]]
