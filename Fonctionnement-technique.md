@@ -1,7 +1,7 @@
 # Fonctionnement technique
 ## Arborescence
 
-![Tree folder](https://github.com/oleronrob/todo-list-app/wiki/Images/tree.PNG)
+![Tree folder](https://raw.githubusercontent.com/wiki/oleronrob/todo-list-app/Images/tree.PNG)
 ## Structure
 ### application
 ### JSON
