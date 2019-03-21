@@ -1,5 +1,5 @@
 # [Home](https://github.com/oleronrob/todo-list-app/wiki)
-# [User manual](https://github.com/oleronrob/todo-list-app/wiki/User_manual)
+# [User manual](https://github.com/oleronrob/todo-list-app/wiki/User-manual)
 # [Fonctionnement technique](https://github.com/oleronrob/todo-list-app/wiki/Fonctionnement-technique)
 * [Store](https://github.com/oleronrob/todo-list-app/wiki/Store)
 * [Model](https://github.com/oleronrob/todo-list-app/wiki/Model)
