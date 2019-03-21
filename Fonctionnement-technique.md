@@ -3,6 +3,13 @@
 
 [[Images/tree.PNG]]
 ## Structure
+MVC (Model-View-Controller) Model
+
+[[Images/mvc model.png]]
+
+With storage (browser is used in this application)
+
+[[Images/MVC-datastorage.png]]
 ### application
 ### JSON
 ### Local storage
