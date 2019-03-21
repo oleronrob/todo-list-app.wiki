@@ -11,7 +11,7 @@
 ## CSS
 
 # TODO
-## [Store]](https://github.com/oleronrob/todo-list-app/wiki/Store)
+## [Store](https://github.com/oleronrob/todo-list-app/wiki/Store)
 ## [Model](https://github.com/oleronrob/todo-list-app/wiki/Model)
 ## [View](https://github.com/oleronrob/todo-list-app/wiki/View)
 
