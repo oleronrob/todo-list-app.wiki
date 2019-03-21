@@ -1,4 +1,4 @@
-# Fonctionnement technique
+
 ## Arborescence
 
 [[Images/tree.PNG]]
@@ -18,18 +18,17 @@ This is an example :
 [[Images/todo json example.JSON]]
 
 ## CSS
-CSS used came from two files
+CSS used came from two files served by node modules
 
 ```
 node_modules/todomvc-common/base.css
 node_modules/todomvc-app-css/index.css
 ```
 
-# TODO
+# JS files
 ## [Store](https://github.com/oleronrob/todo-list-app/wiki/Store)
 ## [Model](https://github.com/oleronrob/todo-list-app/wiki/Model)
 ## [View](https://github.com/oleronrob/todo-list-app/wiki/View)
-
 ## [Controller](https://github.com/oleronrob/todo-list-app/wiki/Controller)
 
 ## TEMPLATE
