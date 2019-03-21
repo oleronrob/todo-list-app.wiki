@@ -15,7 +15,7 @@ With storage (browser is used in this application)
 Browser storage uses JSON format to save todos.
 
 This is an example : 
-[[Images/todo json example.JSON]]
+[[Images/todo json example.png]]
 
 ## CSS
 CSS used came from two files served by node modules
