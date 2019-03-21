@@ -10,12 +10,20 @@ MVC (Model-View-Controller) Model
 With storage (browser is used in this application)
 
 [[Images/MVC-datastorage.png]]
-### application
+
 ### JSON
-### Local storage
-### Controller
+Browser storage uses JSON format to save todos.
+
+This is an example : 
+[[Images/todo json example.JSON]]
 
 ## CSS
+CSS used came from two files
+
+```
+node_modules/todomvc-common/base.css
+node_modules/todomvc-app-css/index.css
+```
 
 # TODO
 ## [Store](https://github.com/oleronrob/todo-list-app/wiki/Store)
